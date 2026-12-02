@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Supervisi SOP Hemodialisa",
-  "short_name": "Supervisi HD",
-  "description": "Supervisi SOP Instalasi Hemodialisa RSUD Welas Asih",
+  "name": "SOP dan Supervisi Hemodialisa",
+  "short_name": "SOP Supervisi HD",
+  "description": "SOP dan Supervisi Instalasi Hemodialisa RSUD Welas Asih",
   "lang": "id",
   "start_url": "./",
   "scope": "./",

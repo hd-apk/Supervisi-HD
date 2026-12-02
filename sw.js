@@ -1,6 +1,6 @@
 /* Service worker Supervisi SOP HD: jaringan dulu, cadangan dari cache */
-const CACHE='supervisi-hd-v1';
-const SHELL=['./','index.html','config.js','manifest.webmanifest','icon-192.png','icon-512.png'];
+const CACHE='supervisi-hd-v3';
+const SHELL=['./','index.html','config.js','sop-data.js','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).catch(()=>{}));
